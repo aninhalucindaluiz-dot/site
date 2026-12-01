@@ -1,0 +1,104 @@
+
+/* Configuração geral */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: #333;
+}
+
+/* Caixa da planta */
+.planta {
+  position: relative;
+  width: 100%;
+  max-width: 596px;
+  margin: 20px auto;
+}
+
+/* Imagem da planta */
+.planta img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Áreas clicáveis */
+.comodo {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  background: transparent;
+  color: transparent;
+  font-size: 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Efeito ao passar o mouse */
+.comodo:hover,
+.comodo:focus {
+  border: 2px solid blue;
+  background: rgba(0, 0, 255, 0.12);
+  outline: none;
+}
+
+/* COPA */
+.copa {
+  left: 0%;
+  top: 0%;
+  width: 35.2%;
+  height: 29.1%;
+}
+
+/* ESCRITÓRIO */
+.escritorio {
+  left: 35.2%;
+  top: 0%;
+  width: 64.8%;
+  height: 59.1%;
+}
+
+/* BANHEIRO */
+.banheiro {
+  left: 0%;
+  top: 29.1%;
+  width: 21%;
+  height: 29.9%;
+}
+
+/* RECEPÇÃO */
+.recepcao {
+  left: 0%;
+  top: 59.1%;
+  width: 35.2%;
+  height: 40.9%;
+}
+
+/* SALA DE REUNIÃO */
+.reuniao {
+  left: 35.2%;
+  top: 59.1%;
+  width: 64.8%;
+  height: 40.9%;
+}
+
+/* Informações dos ambientes */
+.info {
+  display: none;
+  max-width: 596px;
+  margin: 15px auto;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: left;
+}
+
+/* Mostrar informações ao clicar */
+.info:target {
+  display: block;
+}
